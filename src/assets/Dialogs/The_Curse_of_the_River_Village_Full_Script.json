@@ -1,0 +1,517 @@
+{
+    "title": "The Curse of the River Village - One-Shot Script",
+    "meta": {
+        "notes": "Full script exported (compact JSON). Includes run of show, core rules, links, and full scene dialogue & GM instructions."
+    },
+    "scenes": [
+        {
+            "scene_number": "1",
+            "scene_title": "Welcome & Characters",
+            "time_range": "0:00-5:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 1]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"Welcome to The Curse of the River Village, inspired by Bengali mythology. You'll play heroes working together to break a curse, which will take you on a journey through the Sundarban Mangrove Forest and defeat evil characters! When you decide what to do, you will think like your character."
+                },
+                {
+                    "character": "GM",
+                    "line": "Now let's take out our brain [motion pretend to take brain out of head] and let's take the brain of our new character. THIS (character sheet) is you now!"
+                },
+                {
+                    "character": "GM",
+                    "line": "Hand out character sheets to anyone who joined late and doesn't yet have one."
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 2]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"Hold your sheet up. On my cue, read your name and quote.\" (Go around once.)"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"Our three stats are Strength (hit hard), Wisdom (notice, think, remember), and Charisma (talk, persuade, lead). When I ask for a roll, roll a d20 and add the stat I name. Higher is better.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Pause & Prompt - \"Turn to a partner and say one word or sentence your character would say about themselves.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: 'Now let's look at our character bonuses together! Everyone has different things they are particularly good at, as indicated by how much bonus you have for each.'"
+                },
+                {
+                    "character": "GM",
+                    "line": "We start with Strength! This is how strong you are and how hard you can hit. During the quest, you might need to go into battle!  Raise your hand if you have +0 strength… +1 strength… +2 strength … +3 strength…"
+                },
+                {
+                    "character": "GM",
+                    "line": "Next is Wisdom! This is how well your character notices and understands things around them. Raise your hand if you have +0 wisdom… +1 wisdom … +2 wisdom… +3 wisdom."
+                },
+                {
+                    "character": "GM",
+                    "line": "Last is Charisma! This is how good you are at talking to people and making friends. It helps you persuade others and be a leader. Raise your hand if you have +0 charisma… +1 charisma … +2 charisma… +3 charisma."
+                },
+                {
+                    "character": "GM",
+                    "line": "At different points in the game, I will ask you to roll this big dice. It's called a D20-  guess how many sides it has?!  ● When we play, the higher the number, the better.   ● The bonus points for Strength, Wisdom, and Charisma will give your number a boost when you use those characteristics."
+                },
+                {
+                    "character": "GM",
+                    "line": "If you lose all of your health points (HP), you are knocked out, but there are ways for you to regain HP."
+                }
+            ]
+        },
+        {
+            "scene_number": "2",
+            "scene_title": "Rochelle Bakery",
+            "time_range": "5:00-12:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 3]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Read-Aloud: \"You're back in your hometown of Rochelle, hopping between cafes. It's known as the Great City, a place with many cultures and people - [like the New York City of this world.] You all are a group of adventurers since childhood, always sticking your nose where it doesn't belong but also helping a lot of people along the way."
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 4]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "\"You enter the Babu Bakery, famous for Nokshi Pita-golden, patterned rice cakes- using their family recipes from Malda. Now this pita is a real bengali treat, have you seen this before? Priya Babu, the eldest daughter of the Babu family, age 14, with honey-brown eyes and a long braid, is frying fresh pitas."
+                },
+                {
+                    "character": "Narrator",
+                    "line": "The Babu family moved from the remote River Village of Malda; they stand out with distinct facial features from the River region. The Babu family immigrated to Rochelle 10 years ago, seeking opportunities in the big city."
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 5]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Ask: \"What's your relationship to Priya? Use your imagination! There's no wrong or right answers.\" (Take 2-3 fast answers. If players don't quickly ideas, you can suggest childhood friend, secret crush, etc. to help them get ideas)"
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 6]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "A bright green parrot bursts in and drops a letter."
+                },
+                {
+                    "character": "Parrot",
+                    "line": "As parrot: \"SQUACK SQUAK PRIYA PRIYA NEWS SQUACK. Your grandma...cursed. SQUACK\""
+                },
+                {
+                    "character": "Priya",
+                    "line": "Priya reads. As Priya: \"My grandma in Malda has been cursed! I have to go help her, but to get to my ancestral village, I have to go through the dangerous Sundarbans Mangrove Forest. Will you come with me?\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Pause & Prompt - Teamwork: \"Plan as a team for 30 seconds: what do you ask Priya before deciding?\""
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 7]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Examples of things Priya could reply with, depending on player questions:"
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"I have to go back to Malda, find out what's causing the curse, and perform whatever ritual is needed to break it. I'll need help.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"The Sundarban Mangrove forests are dangerous, and it takes a week on foot to get there. It's treacherous for even experienced travelers.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"I didn't leave Malda by choice. My parents moved us to Rochelle, hoping for a better life in the big city. But I always felt something pulling me back to Malda, to the stories my grandmother would tell me, and to the traditions we carried. Now, with this letter, it seems I must return, not just for myself, but to save my grandmother.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"I don't know for sure what's causing the curse. The Sundarbans forest is full of spirits and jinn. If something disturbed them, it could have caused this curse.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"Malda is truly beautiful, and with many delicious things to eat- we can bring back more recipes to add to the bakery. And of course you will always have unlimited pitas when you come to my bakery! \""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"If we can save my grandma and prevent others from getting curse, the village will be so thankful and reward you all with an ancient treasure.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● \"Will you take the journey with me to break this curse?\""
+                },
+                {
+                    "character": "GM",
+                    "line": "[If players choose NOT to go on the journey, they can stay and work in the store, but they probably will get bored.]"
+                },
+                {
+                    "character": "GM",
+                    "line": "If players agree:"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"Each of you rolls d20, the result is the number of pitas you can pack. Write that number. You may eat pitas when given the chance in the quest to gain +1 HP for each, and you can share it with teammates or others. But be careful if you don't have enough pitas for energy consuming activities you will lose a HP instead \""
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"Priya takes you to her supplies closet, Grab supplies. Look at your backpack list from the character sheet and discuss with your teammates what to bring."
+                },
+                {
+                    "character": "GM",
+                    "line": "Remember we're going to be crossing the forest, river and village lands. You might need this if you end up stuck."
+                },
+                {
+                    "character": "GM",
+                    "line": "Circle five items on your sheet to pack. Yes all your pitas count as one item \" (Give ~1-2 minutes total for both pita roll and item choices.)"
+                },
+                {
+                    "character": "GM",
+                    "line": "Transition: \"You set out. The air grows humid as mangroves weave a dark canopy ahead.\""
+                }
+            ]
+        },
+        {
+            "scene_number": "3A",
+            "scene_title": "Sundarbans - Jinn Riddle Path",
+            "time_range": "12:00-22:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 8]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Read-Aloud: \"The path is narrow and winding and the dense foliage of the Sundarbans mangrove forest surrounds you as you venture deeper into the forest. Every direction seems to lead into an endless maze of trees and vines. Suddenly you hear the bushes shake... Shapes gather from mist. A group of big, ethereal figures-- Forest jinn!--  hover with glowing amber eyes."
+                },
+                {
+                    "character": "Jinn",
+                    "line": "Their leader grins: 'We guard these paths. Solve a riddle, and we guide you. Fail, and be lost. Do you accept?'"
+                },
+                {
+                    "character": "GM",
+                    "line": "[Slide 9]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Optional check: \"If you want to judge whether you can trust them, roll for Wisdom, target 10.\" Each of you roll a d20, then add your WISDOM BONUS."
+                },
+                {
+                    "character": "GM",
+                    "line": "If the highest number the players roll + Wisdom BONUS is:"
+                },
+                {
+                    "character": "GM",
+                    "line": "● 1-9: Unclear intentions; better be careful."
+                },
+                {
+                    "character": "GM",
+                    "line": "● 10-14: You sense they are being mischievous, not hostile."
+                },
+                {
+                    "character": "GM",
+                    "line": "● 15-19: You sense they are being mischievous, not hostile, AND Priya shares, \"The jinn could accept an offering of food or weapons to be convinced to help us. We should definitely do the riddle.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "If get a \"Nat20\" or natural 20 (d20 with no bonus): We will give you the riddle and if you solve it, the player who solves it will be imbued with Forest Jinn magic, giving them 3 HP. And, since you seem to be a friend of the Jinn, we will take you to Malda even if you fail to solve the riddle."
+                },
+                {
+                    "character": "GM",
+                    "line": "You all need to decide: do you want to TALK to the jinn and solve the RIDDLE, or ATTACK?"
+                },
+                {
+                    "character": "GM",
+                    "line": "During your discussion you get hungry, right now you have an opportunity to eat/give pitas of max 3!"
+                },
+                {
+                    "character": "GM",
+                    "line": "Riddle: \"I have towns but no houses, forests but no trees, and rivers but no water. What am I?\" [Answer: A map.]"
+                },
+                {
+                    "character": "GM",
+                    "line": "HARDER Riddle option if they answer it quickly: That riddle was too easy for adventurers like you  \"My first is what you are.  My second is where roots tangle, where spirits make their home.  Together, I live where land and water meet. What am I?\" [Answer: Mangrove.]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"You only get 3 guesses. So work together as a team to try to figure out the answer and agree on what your guesses will be.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "If stuck: Any players can roll for CHARISMA to see if you can charm the jinn into giving a hint."
+                },
+                {
+                    "character": "GM",
+                    "line": "Roll a d20 + add CHARISMA bonus."
+                },
+                {
+                    "character": "GM",
+                    "line": "If the highest number the players roll is:"
+                },
+                {
+                    "character": "GM",
+                    "line": "● 1-9: The jinn is impatient. \"Hurry up! You have 30 seconds!\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● 10-16: Jinn says, \"It's something that you use to guide your way.\" ; HARDER riddle: \"Name where you are now, a place with 2 names together.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● 17 or higher: Jinn says, \"Think of something that can show you the world and is helpful when you need to get somewhere.\"; HARDER riddle: the clue above + \"The first name is people, the second is trees.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Nat20: \"It's a 3 letter word that starts with an M. Or HARDER above clues + \"the first rhymes with can, the second with stove\"\""
+                },
+                {
+                    "character": "GM",
+                    "line": "On correct answer: Read-Aloud: \"The jinn nod and reveal a slim chhot boat, a long, skinny wooden boat traditionally used in Bengal's rivers. The boat is beautifully crafted, with intricate carvings along its sides."
+                },
+                {
+                    "character": "GM",
+                    "line": "The boat glides effortlessly through narrow, hidden waterways. The jinns steer the boat through secret paths that only they know, that cut through the heart of the forest and allow the players to reach Malda much faster and without further incident. Still being a time and energy consuming activity you lose 1 pita for this activity."
+                },
+                {
+                    "character": "GM",
+                    "line": "[You otherwise would have had to try to build a raft or swim across dangerous waters.]"
+                },
+                {
+                    "character": "GM",
+                    "line": "On failure (3 wrong guesses):  ● Say: \"For every incorrect guess, everyone loses 2 pitas or 1 HP.\"  ● Read-Aloud: \"The jinn dissolve, laughing. Paths twist. You must find your own way across the river.\" → Go to 3B) River Crossing."
+                },
+                {
+                    "character": "GM",
+                    "line": "If players insist on ATTACKING the jinn: Run one quick round using the Combat Damage table below; after taking 3+ damage, the jinn disengage and vanish. Move on to 3B or to Part 4 as time allows."
+                },
+                {
+                    "character": "GM",
+                    "line": "● Read-Aloud: Anyone who wants to attack- use your imagination to describe your action (e.g., shooting an arrow), then roll a d20 plus add their STRENGTH bonus to see if it succeeds."
+                },
+                {
+                    "character": "GM",
+                    "line": "● After each attacking character takes a turn, the Forest Jinn attack back (e.g., summoning mists to block the sight of their attackers)"
+                },
+                {
+                    "character": "GM",
+                    "line": "● Say: \"I will roll for the Jinn to attack anyone who has attacked them.\"  ● Then attack and calculate damage."
+                },
+                {
+                    "character": "GM",
+                    "line": "● Combat Damage (players and enemies): ○ 1-9 = miss ○ 10-14 = 1 damage (target loses 1 HP) ○ 15-19 = 2 damage (target loses 2 HP) ○ 20+ = 3 damage (natural 20 = an extra cool effect, which the player can describe- the more creative, the better!)"
+                },
+                {
+                    "character": "GM",
+                    "line": "● Resolution: After the Forest Jinn takes 3+ damage, he will retreat: ○ Say: \"The Jinn lets out a haunting shriek as its shadowy form twists in pain. It turns from you all and flees across the river. As it flies over the river's water, the current slows and turns to frigid ice. A thick, icy bridge has been made across the river as the Jinn disappears into the mangrove.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "■ The haunting shriek hurts the characters (at your discretion): nearby characters take 1-3 points of damage."
+                }
+            ]
+        },
+        {
+            "scene_number": "3B",
+            "scene_title": "River Crossing Challenge",
+            "time_range": "12:00-22:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 10]"
+                },
+                {
+                    "character": "GM",
+                    "line": "Say: \"How do you try to cross? Build a raft, swim, or search for a natural crossing? Will you all do the same strategy and work together or will you choose different ones?"
+                },
+                {
+                    "character": "GM",
+                    "line": "Pause & Prompt - Imagination: What clever or unique idea does your character suggest to cross the river?"
+                },
+                {
+                    "character": "GM",
+                    "line": "● Build a Raft: Describe how you would build it with the supplies available. Wisdom Target 12 and requires supplies in a backpack. Success: \"It floats, but wobbly.\" Fail: \"Halfway across it cracks; everyone loses 1 pita (washed away) and has to try again.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● Swim: Strength Target 14. Success: \"You reach the other bank, exhausted. Lose 1 HP\" Fail: \"A current drags you; you come back soaked and lose 1 pita and 2 HP\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● Search for a Crossing: Wisdom Target 10. Success: \"You find a fallen tree bridge and carefully cross safely.\" Fail: \"You attempt to cross on a fallen tree bridge but it is unstable and you fall into the water. Lose 3 HP\""
+                },
+                {
+                    "character": "GM",
+                    "line": "If anyone falls in twice: Priya helps but the group loses 1 pita."
+                },
+                {
+                    "character": "GM",
+                    "line": "If the group does not take the jinn's boat: the journey through the forest and along the riverbanks takes 7 days. Each player must mark off 7 pitas from their supply (one eaten per day). If anyone runs out, others can share with them; if anyone gets to 0, they arrive in Malda weak and lose 2 HP."
+                },
+                {
+                    "character": "GM",
+                    "line": "Transition: \"Beyond the forest, bright rice fields open. At the far edge, the village of Malda.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Opportunity to eat/give pitas max 3."
+                }
+            ]
+        },
+        {
+            "scene_number": "4",
+            "scene_title": "The Cursed Village of Malda & Grandma",
+            "time_range": "22:00-35:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 11]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Read-Aloud: \"The Cursed Village of Malda is quiet and tense. Villagers eye Priya as an outsider. A cluster of aunties whisper, then one leads you to a small lamplit hut.\""
+                },
+                {
+                    "character": "Auntie",
+                    "line": "As Auntie: \"Your grandmother's curse must be the work of the evil jinn Bahadur. They say he was banished for seeking to control the forces of nature for personal gain...\""
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Read-Aloud: \"You reach the house. Inside, Grandma lies weak on a cot.\""
+                },
+                {
+                    "character": "Grandma",
+                    "line": "As Grandma (weakly): \"My child... the curse grows. To reverse it, you must defeat Bahadur... But you cannot do it without the voodoo doll. Weaken him, then burn the doll before him- only then can the curse be undone.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "With that, she closes her eyes and her skin pales even more."
+                },
+                {
+                    "character": "GM",
+                    "line": "Ask: \"What do you want to do?\" If need a hint, ask: \"Anyone want to speak or examine the room?\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● Wisdom Target 10  ○ Success: \"You spot a small twisted doll beside the bed.\"  ○ Fail: \"You can't find anything because the room is so cluttered with things.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "■ Pause & Prompt - In-character: \"Say one sentence your character tells Grandma to give her hope. That may help reinvigorate her enough for her to remember where the voodoo doll is.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "■ If sentences are on-character and hopeful, Grandma says: \"under my bed... the doll is...\""
+                }
+            ]
+        },
+        {
+            "scene_number": "5",
+            "scene_title": "Final Battle: Bahadur",
+            "time_range": "35:00-45:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "[Slide 12]"
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Trigger Scene A (if you're still traveling): Read-Aloud: \"Once you pick up the doll. The sky darkens; the river churns backward. A towering shadow with burning eyes rises. Bahadur.\""
+                },
+                {
+                    "character": "Narrator",
+                    "line": "Trigger Scene B (if in Grandma's hut): Read-Aloud: \"The lamp sputters. Shadows stretch and gather into one tall, menacing figure with burning eyes. Bahadur: 'You dare meddle with my curse? Foolish children. The river bends to my will, and so will you!'\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Bahadur (Boss) ● HP 20 ● Attack: d20 + 2 (use Combat Damage table for how much he deals) ● Special: When Bahadur first drops to 6 HP or less, he staggers-this is the window to burn the doll."
+                },
+                {
+                    "character": "GM",
+                    "line": "● Combat Damage (players and enemies): ○ 1-9 = miss ○ 10-14 = 1 damage (target loses 1 HP) ○ 15-19 = 2 damage (target loses 2 HP) ○ 20+ = 3 damage (natural 20 = an extra cool effect, which the player can describe, the more creative the better!)"
+                },
+                {
+                    "character": "GM",
+                    "line": "Fight Flow 1. GM decides order that players and Bahadur to battle. If time you can roll for the order from everyone getting a turn from highest to lowest roll. And both options Bahadur gets chance to attack after 2 turns."
+                },
+                {
+                    "character": "GM",
+                    "line": "2. On your turn: Describe the action in character, with as much creativity as possible, and roll using Strength to strike, Wisdom for clever stunts, or Charisma to distract/taunt (narrate how it deals damage). Use the Combat Damage table."
+                },
+                {
+                    "character": "GM",
+                    "line": "a. Or instead of an attack you can share/eat a pita to heal yourself or a team member during turn."
+                },
+                {
+                    "character": "GM",
+                    "line": "3. Pause & Prompt - Teamwork: \"Huddle for 20 seconds: who burns the doll, you must use the torch to burn the doll only after Bahadur drops to 6 or less HP"
+                },
+                {
+                    "character": "GM",
+                    "line": "Win Condition: ● Reduce Bahadur to 6 HP or less, then someone must spend their turn to burn the doll in front of him (no roll needed if they narrate how they do it safely). ○ When Bahadur is at 6 HP: Bahadur staggers, howls in rage and looks visibly weakened."
+                },
+                {
+                    "character": "GM",
+                    "line": "● When the doll burns: Read-Aloud: \"Bahadur's form cracks like ash in a wind. The curse snaps. Warmth returns to Grandma's face.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "● Villager thanks: \"Villagers were nearby hearing this commotion, they come in and give thanks, For our heroes, an ancient potion and recipe for long-lasting pita dough. May your packs never be empty of pita.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Lose Condition: If all players drop to 0 HP: Read-Aloud: \"Shadows close in. Priya grabs the doll and dashes for help. As you lay there waiting for help, you vow to return stronger.\""
+                }
+            ]
+        },
+        {
+            "scene_number": "6",
+            "scene_title": "Wrap",
+            "time_range": "43:00-45:00",
+            "dialogue": [
+                {
+                    "character": "GM",
+                    "line": "Say: \"Well fought, heroes. Please take our short survey.\""
+                },
+                {
+                    "character": "GM",
+                    "line": "Hand out and assist."
+                },
+                {
+                    "character": "GM",
+                    "line": "If time remains, ask any of these questions:"
+                },
+                {
+                    "character": "GM",
+                    "line": "● What was a moment your imagination helped?"
+                },
+                {
+                    "character": "GM",
+                    "line": "● What's something another player did during the game that you enjoyed / appreciated?"
+                },
+                {
+                    "character": "GM",
+                    "line": "● What's one choice your character made that felt true to them?"
+                },
+                {
+                    "character": "GM",
+                    "line": "● What did you like about the game?"
+                }
+            ]
+        }
+    ]
+}
